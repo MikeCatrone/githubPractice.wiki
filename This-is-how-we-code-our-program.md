@@ -1,5 +1,7 @@
 
-![](https://s3.amazonaws.com/rails-camp-tutorials/blog/programming+memes/works-doesnt-work.jpg)
+
+![](https://miro.medium.com/1*KcQUEkOQ1LoMDHkMZ-Yymw.jpeg)
+
 
 
 Thank you
